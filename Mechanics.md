@@ -1,0 +1,7 @@
+# Skills
+### Basics
+A player can level any skills they want using stamina that is replenished after resting. Certain classes have an affinity for certain combat skills. For example, a cleric has affinity for faith while a rogue has affinity for dexterity. Having an affinity towards a skill means that the player earns additional exp points after battle and after training. Likewise, certain classes have an aversion to certain combat skills. For example, a rogue will have an aversion to magic skills. Having an aversion means the player will gain less exp points after battle and training
+### Training and Skill leveling
+Players can spend stamina to train a combat skill of their choosing. The amount earned is based on a basic random range that can be increased or decreased based on modifiers such as affinity. Combat skills can also be leveled during battle, each combat skill can gain exp after each turn (silently, do not alert player until after battle) depending on the weapon, ability, or spell used.
+### Runes
+Certain classes will be able to naturally learn spells on level up, however it is possible to learn new abilities and spells from runes. Not every class can learn every spell or ability, there are master spells that only that class can learn. Runes can also be used to power-up spells and abilities that have already been learned by the class (there is a level cap for each spell/ability). 
