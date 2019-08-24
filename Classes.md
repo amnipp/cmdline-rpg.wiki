@@ -3,7 +3,8 @@ Currently, there are four classes in development:
 1) Paladin - Tank class, physical damage
    Some potential skills may include: 
       a) A taunt ability that increases the likelihood that they will be attacked
-      b) A damage mitigation ability that will protect another player if they are attacked
+      b) An ability to cover an ally mitigating and absorbing a % of damage 
+      c) Party-wide mitigation
 
 2) Rogue - Melee dps
 
