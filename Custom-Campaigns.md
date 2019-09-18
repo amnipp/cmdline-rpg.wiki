@@ -1,0 +1,2 @@
+## Dungeon Masters
+Cmdline-rpg allows people to create their own custom campaigns with their own custom overworlds, stories, and dungeons. New characters can be made for these campaigns or custom characters can be made with certain presets, gear, and other configurations. 
