@@ -1,0 +1,2 @@
+# Adventuring through the Story
+Players will be able to play through the story to unlock different parts of the overworld and progress their characters. The story will take adventurers through different dungeons and quests. 
