@@ -1,0 +1,14 @@
+## List of different areas in the game to explore
+
+***
+### Canyonwood Forest
+A forest nestled deep in a giant canyon. At first glance, it seems artificially made, but nobody is truly certain.
+Many different inhabitants populate the zone, particularly an alliance of elves and pixies struggling to fight off
+an ever-growing army of clockwork soldiers. The origin of the clockwork invaders is unknown, but they're swiftly
+establishing camps and fortresses around the forest as they harvest all the resources from their surrounding areas. 
+
+### Ice Tomb Tundra
+A Tundra where not many strongholds exist. The tundra is often used by raiders to travel between different zones, making it dangerous for lone or small groups of adventurers. It's rumored that a group of Beastkin have created homes and tunnels underneath the wasteland, protecting themselves from adventurers.
+
+### Dusk Sand Valley
+A desert situated between the mountains of the Mystical Massif. Naturally, the desert commonly has dust storms, but also has a peculiar fog shrouding the sands ahead of adventurers. The inhabitants of the area are primarily undead who have created fortresses and small camps. In a few corners of the valley, Dwarven camps and adventurers can be found scouting the desert, trying to understand the cause of the strange fog. 
