@@ -11,4 +11,7 @@ establishing camps and fortresses around the forest as they harvest all the reso
 A Tundra where not many strongholds exist. The tundra is often used by raiders to travel between different zones, making it dangerous for lone or small groups of adventurers. It's rumored that a group of Beastkin have created homes and tunnels underneath the wasteland, protecting themselves from adventurers.
 
 ### Dusk Sand Valley
-A desert situated between the mountains of the Mystical Massif. Naturally, the desert commonly has dust storms, but also has a peculiar fog shrouding the sands ahead of adventurers. The inhabitants of the area are primarily undead who have created fortresses and small camps. In a few corners of the valley, Dwarven camps and adventurers can be found scouting the desert, trying to understand the cause of the strange fog. 
+A desert situated between the mountains of the Mystical Massif. Naturally, the desert commonly has dust storms, but also has a peculiar fog shrouding the sands ahead of adventurers. The inhabitants of the area are primarily undead who have created fortresses and small camps. In a few corners of the valley, Dwarven and human adventurers can be found scouting the desert, trying to understand the cause of the strange fog. 
+
+### Mystical Massif
+A small group of mountains that have a plethora of wildlife and flora. Even renowned explorers have struggled to navigate the terrain. Some have claimed to see golems wandering across the mountains, but no physical evidence exists. Small camps can be found scattered across the mountains. 
