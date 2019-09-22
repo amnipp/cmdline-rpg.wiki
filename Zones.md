@@ -15,3 +15,9 @@ A desert situated between the mountains of the Mystical Massif. Naturally, the d
 
 ### Mystical Massif
 A small group of mountains that have a plethora of wildlife and flora. Even renowned explorers have struggled to navigate the terrain. Some have claimed to see golems wandering across the mountains, but no physical evidence exists. Small camps can be found scattered across the mountains. 
+
+### Blood Blade Foothills 
+Grassy foothills with the ruins and aftermath of many different wars. The battles that have taken place here have completely driven out most of the prior residents. A small militia maintains order for the small community that still lives in the area. The remaining villagers have aspirations to rebuild their capital city in the foreseeable future. 
+
+### Elemental Basin
+A large basin that seems to contain multiple landscapes and biomes right next to each other. Many explorers claim that the elemental creatures roaming the basin are responsible for this oddity. 
