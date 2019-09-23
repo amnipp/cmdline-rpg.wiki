@@ -20,4 +20,7 @@ A small group of mountains that have a plethora of wildlife and flora. Even reno
 Grassy foothills with the ruins and aftermath of many different wars. The battles that have taken place here have completely driven out most of the prior residents. A small militia maintains order for the small community that still lives in the area. The remaining villagers have aspirations to rebuild their capital city in the foreseeable future. 
 
 ### Elemental Basin
-A large basin that seems to contain multiple landscapes and biomes right next to each other. Many explorers claim that the elemental creatures roaming the basin are responsible for this oddity. 
+A large basin that seems to contain multiple landscapes and biomes right next to each other. Many explorers claim that the elemental creatures roaming the basin are responsible for this oddity. A group of researchers have setup camps around the basin explore the phenomenon from a distance. 
+
+### Lost Legion Canals
+A series of canals recently re-discovered deep underground. Scholars have learned that the canals were built by an empire that existed hundreds of years ago. Old armor, jewelry, and other items can be found scattered across the canals. 
