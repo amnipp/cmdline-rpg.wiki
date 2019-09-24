@@ -14,4 +14,6 @@ from the land that they build their territories around. Very few of them are fri
 abandoned buildings. 
 3) Demon - they are rarely found out in the wilderness. Adventurers who have seen demons have typically traveled 
 deep beneath the world or have stumbled upon a summoning ground. 
-4) Elemental - Elements come in many different shapes and sizes. Earthen elementals can sometimes take on a semi-human physique, while fiery elementals are seen as floating spheres of fire. 
+4) Elemental - Elementals come in many different shapes and sizes. Earthen elementals can sometimes take on a semi-human physique, while fiery elementals are seen as floating spheres of fire. 
+5) Pixie - typically spell casters, but on rare occasions travelers will encounter rogues or warriors. Although they're typically found in forests, they can be found in a few other places such as the Mystical Massif. 
+6) Dragonkin - Very few adventurers encounter Dragonkin and live to tell the tale. They're notably tall with an anthropomorphic physique. Explorers haven't mapped out that many Dragonkin camps or cities, but the militia of the Blood Blade foothills claim there is a Dragonkin camp somewhere on the outskirts of the hills. 
