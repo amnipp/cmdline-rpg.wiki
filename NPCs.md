@@ -30,6 +30,6 @@ Race: Human <br />
 Description: An alchemist of sorts that sells somewhat questionable concoctions. While not immediately hostile,
 he might have something up his sleeve. <br />
 
-6. Blight Blade Barbarian 
+6. Blight Blade Barbarian <br />
 Race: Human <br />
-Description: A muscular humanoid enemy that's part of the Blight Blade raiders. 
+Description: A muscular humanoid enemy that's part of the Blight Blade raiders. <br />
