@@ -11,6 +11,10 @@ Description: A ghostly entity that roams the shores of abandoned ports and villa
 Race: Pixie <br />
 Description: A Pixie warrior often found with wielding a sword and shield. Although small, their physical attacks are often lethal. They tend to use a blend of physical attacks and magic by enchanting their weapons with special blessings. <br />
 
+3. Fae Dust Sorcerer <br />
+Race: Pixie <br />
+Description: A Pixie spell caster familiar with various schools of magic. They typically cast spells to stun and snare their enemies, giving them a chance to escape from battles. <br />
+
 3. Firestone Golem <br />
 Race: Elemental <br />
 Description: An anthropomorphic golem that is molded from fire and stone. It uses brute force and searing heat
