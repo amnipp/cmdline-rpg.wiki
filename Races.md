@@ -17,3 +17,4 @@ deep beneath the world or have stumbled upon a summoning ground.
 4) Elemental - Elementals come in many different shapes and sizes. Earthen elementals can sometimes take on a semi-human physique, while fiery elementals are seen as floating spheres of fire. 
 5) Pixie - typically spell casters, but on rare occasions travelers will encounter rogues or warriors. Although they're typically found in forests, they can be found in a few other places such as the Mystical Massif. 
 6) Dragonkin - Very few adventurers encounter Dragonkin and live to tell the tale. They're notably tall with an anthropomorphic physique. Explorers haven't mapped out that many Dragonkin camps or cities, but the militia of the Blood Blade foothills claim there is a Dragonkin camp somewhere on the outskirts of the hills. 
+7) Beast - Feral animals that roam the land. 
