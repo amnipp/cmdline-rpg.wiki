@@ -2,7 +2,7 @@
 Players will be able to play through the story to unlock different parts of the overworld and progress their characters. The story will take adventurers through different dungeons and quests. Below will be a list of different campaigns the player can choose from.
 
 ## Harvest Hunters for Hire
-This campaign follows the story of the elves and pixies in Canyonwood Forest who are struggling against a clockwork army that grows day by day. It will be up to players to find the source of the robotic creatures and what their motives are. 
+This campaign follows the story of the elves and pixies in Canyonwood Forest who are struggling against a clockwork army that grows day by day. It will be up to players to find the source of the robotic creatures and what their motives are. As adventurers travel farther into the forest, they'll stumble upon more clockwork settlements and technology. The elves and pixies are hoping that brave explorers will discover where the clockwork are coming from and who is behind their endeavor.  
 
 ## Elemental Epiphany
-Scholars and researchers have been observing the elemental creatures of the Elemental Basin for a couple weeks from afar. They're now ready to start exploring the basin firsthand and need the help of some seasoned explorers. 
+Scholars and researchers have been observing the elemental creatures of the Elemental Basin for a couple weeks from afar. The basin has been completely morphed by the elementals that inhabit different sections of it, creating mini "pseudo-biomes" within the basin itself. Oddities, such as a snowy plateau near a rocky landscape with small volcanoes scattered about it, can be found across the basin. Researchers are now ready to start exploring the basin firsthand and need the help of some explorers. The researchers have put up rewards for any adventurers willing to bring samples of the soils from the different pseudo-biomes in the basin. 
