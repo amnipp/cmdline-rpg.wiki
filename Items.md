@@ -3,7 +3,11 @@ This page will be dedicated to the different types of items in the game.
 ## Weapons
 
 ***
-
+_Starter Weapons_
+1) Blunt Blade - A somewhat small sword. It's not very heavy or sharp. 
+2) Dull Dagger - A dull dagger; it's not very sharp.
+3) Brittle Staff - A staff that's barely more than carved wood. 
+4) Frail Cane - A simple cane; it's made from wood. 
 ## Armor
 
 ***
